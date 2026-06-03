@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Users, Target, BarChart3, BookOpen, Compass, Award, ArrowRight, TrendingUp, BrainCircuit, GraduationCap, FileText, ClipboardCheck, CalendarCheck, UserCheck, Search, CheckCircle2, Building, Lightbulb, Sparkles } from 'lucide-react';
+import { Users, Target, BarChart3, BookOpen, Compass, Award, ArrowRight, TrendingUp, BrainCircuit, GraduationCap, ClipboardCheck, CalendarCheck, UserCheck, Search, CheckCircle2, Building, Lightbulb, Sparkles } from 'lucide-react';
 import { SectionHeading, AnimatedCounter, FadeIn, TestimonialCarousel, LeadForm, ResourceCard } from '../components/ui';
 import { testimonials } from '../data/testimonials';
 

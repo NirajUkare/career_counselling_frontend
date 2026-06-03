@@ -1,4 +1,4 @@
-import { Users, Award, BookOpen, Calendar, Target, CheckCircle2, Star, Play, ExternalLink, ArrowRight } from 'lucide-react';
+import { Users, Award, CheckCircle2, Star, Play, ExternalLink, ArrowRight } from 'lucide-react';
 import { SectionHeading, FadeIn, AnimatedCounter } from '../components/ui';
 import { Link } from 'react-router-dom';
 

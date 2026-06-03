@@ -1,5 +1,5 @@
-import { Mail, Phone, MapPin, MessageCircle, Clock, Send, ArrowRight } from 'lucide-react';
-import { SectionHeading, FadeIn } from '../components/ui';
+import { Mail, Phone, MapPin, MessageCircle, Clock, Send } from 'lucide-react';
+import { FadeIn } from '../components/ui';
 
 export default function Contact() {
   return (

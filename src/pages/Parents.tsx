@@ -1,4 +1,4 @@
-import { Wallet, TrendingUp, GraduationCap, Award, Home, CreditCard, Briefcase, Shield, ArrowRight, CheckCircle2 } from 'lucide-react';
+import { Wallet, TrendingUp, Award, Home, CreditCard, Briefcase, Shield, ArrowRight, CheckCircle2 } from 'lucide-react';
 import { SectionHeading, FadeIn, FAQAccordion } from '../components/ui';
 import { faqs } from '../data/content';
 import { Link } from 'react-router-dom';
